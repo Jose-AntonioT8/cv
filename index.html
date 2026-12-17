@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Currículum de José Antonio Domínguez González — Desarrollador de software, DAM y Máster IA y Big Data."
+    />
+    <title>José Antonio Domínguez González — Currículum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="brand-mini">José Antonio Domínguez</div>
+        <div class="topbar__actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+            <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+          </div>
+          <button class="btn" type="button" data-action="print" data-i18n="print">Imprimir / PDF</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <div class="hero__main">
+          <div class="hero__intro">
+            <div class="photo-slot">
+              <img
+                id="profile-photo"
+                src="./assets/photo.png"
+                alt="José Antonio Domínguez González"
+                width="160"
+                height="160"
+              />
+              <div class="photo-slot__fallback" aria-hidden="true">
+                <span>Foto</span>
+              </div>
+            </div>
+            <div class="hero__copy">
+              <p class="eyebrow">Curriculum Vitae</p>
+              <h1>José Antonio Domínguez González</h1>
+              <p class="hero__role" data-i18n="role">Desarrollador de software en formación</p>
+              <p class="hero__tagline" data-i18n="tagline">
+                DAM · Máster IA y Big Data · Backend, datos e inteligencia artificial
+              </p>
+            </div>
+          </div>
+          <div class="hero__links">
+            <a class="chip-link" href="mailto:joseantdominguezgonzalez@gmail.com">Email</a>
+            <a class="chip-link" href="https://github.com/Jose-AntonioT8" target="_blank" rel="noopener">GitHub</a>
+            <a
+              class="chip-link"
+              href="https://www.linkedin.com/in/jos%C3%A9-antonio-dom%C3%ADnguez-gonz%C3%A1lez-21b950349/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+            <a class="chip-link" href="tel:+34642456584">+34 642 456 584</a>
+          </div>
+        </div>
+
+        <aside class="hero__side">
+          <ul class="contact-list">
+            <li>
+              <span>Email</span>
+              <a href="mailto:joseantdominguezgonzalez@gmail.com">joseantdominguezgonzalez@gmail.com</a>
+            </li>
+            <li>
+              <span data-i18n="locationLabel">Ubicación</span>
+              <strong>Estación de Cártama, Málaga, España</strong>
+            </li>
+            <li>
+              <span>GitHub</span>
+              <a href="https://github.com/Jose-AntonioT8" target="_blank" rel="noopener">Jose-AntonioT8</a>
+            </li>
+            <li>
+              <span>LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/jos%C3%A9-antonio-dom%C3%ADnguez-gonz%C3%A1lez-21b950349/"
+                target="_blank"
+                rel="noopener"
+                >Perfil</a
+              >
+            </li>
+          </ul>
+        </aside>
+      </section>
+
+      <div class="layout">
+        <div class="main-col">
+          <button type="button" class="panel panel--clickable" id="about" data-panel="about">
+            <div class="panel__header">
+              <h2 data-i18n-section="about">Perfil profesional</h2>
+            </div>
+            <div class="panel__body">
+              <p class="about-text" data-i18n="about"></p>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+
+          <button type="button" class="panel panel--clickable" id="experience" data-panel="experience">
+            <div class="panel__header">
+              <h2 data-i18n-section="experience">Experiencia</h2>
+            </div>
+            <div class="panel__body">
+              <div class="timeline" id="experience-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+
+          <button type="button" class="panel panel--clickable" id="education" data-panel="education">
+            <div class="panel__header">
+              <h2 data-i18n-section="education">Formación</h2>
+            </div>
+            <div class="panel__body">
+              <div class="timeline" id="education-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+
+          <button type="button" class="panel panel--clickable" id="certifications" data-panel="certifications">
+            <div class="panel__header">
+              <h2 data-i18n-section="certifications">Certificaciones</h2>
+            </div>
+            <div class="panel__body">
+              <div class="timeline" id="certs-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+        </div>
+
+        <aside class="side-col">
+          <button type="button" class="panel panel--clickable" id="skills" data-panel="skills">
+            <div class="panel__header">
+              <h2 data-i18n-section="skills">Conocimientos técnicos</h2>
+            </div>
+            <div class="panel__body">
+              <div id="skills-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+
+          <button type="button" class="panel panel--clickable" id="soft" data-panel="soft">
+            <div class="panel__header">
+              <h2 data-i18n-section="soft">Habilidades blandas</h2>
+            </div>
+            <div class="panel__body">
+              <div class="tags" id="soft-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+
+          <button type="button" class="panel panel--clickable" id="languages" data-panel="languages">
+            <div class="panel__header">
+              <h2 data-i18n-section="languages">Idiomas</h2>
+            </div>
+            <div class="panel__body">
+              <div class="tags" id="lang-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+
+          <button type="button" class="panel panel--clickable" id="info" data-panel="info">
+            <div class="panel__header">
+              <h2 data-i18n-section="info">Información</h2>
+            </div>
+            <div class="panel__body">
+              <div class="tags" id="info-list"></div>
+              <p class="panel__hint" data-i18n="openHint">Pulsa para ver más</p>
+            </div>
+          </button>
+        </aside>
+      </div>
+
+      <p class="footer">José Antonio Domínguez González · 2006</p>
+    </main>
+
+    <div class="modal" id="cv-modal" hidden>
+      <div class="modal__backdrop" data-close-modal></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        tabindex="-1"
+      >
+        <div class="modal__top">
+          <h2 id="modal-title"></h2>
+          <button type="button" class="modal__close" data-close-modal aria-label="Close">×</button>
+        </div>
+        <div class="modal__content" id="modal-content"></div>
+      </div>
+    </div>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/certs.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
